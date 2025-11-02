@@ -1,8 +1,17 @@
 package recurssions;
 
+import java.util.ArrayList;
+
 public class recurMain {
     public static void main(String[] args) {
-        check  c= new check();
-        System.out.println(c.method(new int[]{1,3,5}, 5, 0, 0));
+        combinational c = new combinational();
+        ArrayList<Integer> curr = new ArrayList<>();
+        ArrayList<ArrayList<Integer>> res = new ArrayList<>();
+        
+        c.method(new int[]{2,3,6,7}, 7, 0, 0, curr, res);
+
+        for(ArrayList<Integer> i: res){
+            System.out.println(i);
+        }
     }
 }
